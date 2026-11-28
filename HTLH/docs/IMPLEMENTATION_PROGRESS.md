@@ -1,10 +1,10 @@
 # HTLH — Implementation Progress & Acceptance Tests
 
-Active Run: RUN_01
-Expected Branch: feature/form-based-skill
-Progress File: Docs/PROGRESS_FORM_SKILL.md
+Active Run: RUN_02
+Expected Branch: feature/character-workbench
+Progress File: Docs/PROGRESS_WORKBENCH.md
 
-> Note: actual outer-repo branch is `f001/form-based-skill-system`; owner approved working on it (see progress file). RUN_02 (Workbench) has not started.
+> Note: actual outer-repo branch is `f002/character_workbench` (D:\lac-hong-warrior); owner approved it on 2026-11-28. RUN_01 (`f001/form-based-skill-system`, commit 7e59116) was fast-forward merged into it with owner approval. RUN_01 evidence: `Docs/PROGRESS_FORM_SKILL.md`.
 
 **Specification:** `Docs/IMPLEMENTATION_SPEC.md` v3.1  
 **Execution:** sole Claude Code agent, no Herdr  
@@ -79,23 +79,23 @@ Status vocabulary: PASSED / FAILED / NOT TESTED / BLOCKED. All tests start NOT T
 | A05 | Cooldowns independent per SkillID and persist across form switch/re-equip; rejected activation starts no cooldown | NOT TESTED | — |
 | A06 | Rapid input, interruption, stale completion and form transition do not corrupt execution state | NOT TESTED | — |
 | A07 | Gameplay HUD/Skill Tree reflects actual state and input actions; existing save integration validated if present | NOT TESTED | — |
-| A08 | EUW opens and docks/resizes in editor; controls work without Blueprint graph or manual DataTable editor | NOT TESTED | — |
-| A09 | All registered character stats and source rows displayed before PIE; unavailable runtime fields labeled | NOT TESTED | — |
-| A10 | Correct initialized PIE target; opening mid-PIE and switching targets work; no cross-world writes | NOT TESTED | — |
-| A11 | Runtime base override and invested points recalculate actual gameplay stats; HUD reflects changes | NOT TESTED | — |
-| A12 | Current HP/Stamina and modifiers editable via validated API; valid bounds and reset policy | NOT TESTED | — |
-| A13 | Level/point preview uses existing rule or labeled test budget, does not spend normal progression | NOT TESTED | — |
-| A14 | Source row edit, diff, explicit save and readback; preserves unrelated fields/rows and handles conflicts/save failures | NOT TESTED | — |
-| A15 | New PIE and asset reload use saved test configuration; staged changes survive stopping PIE | NOT TESTED | — |
-| A16 | Library lists complete actual catalog across four forms, including normally locked skills | NOT TESTED | — |
-| A17 | Selecting skill shows complete available fields; unavailable labeled; supported edits affect real execution and persist to source | NOT TESTED | — |
-| A18 | Debug Unlock All defaults ON for authorized PIE target, ownership/points unchanged; compatible equip works and actual form activation obeys rules | NOT TESTED | — |
-| A19 | Debug off/detach/close/end PIE revokes permission and restores/clears invalid equipment; normal saves unaffected; packaged game cannot enable debug | NOT TESTED | — |
-| A20 | HP graph reflects actual damage/heal; Stamina graph reflects actual expenditure/regen; current/max displayed | NOT TESTED | — |
-| A21 | Recording controls, bounded memory, pause and repeated PIE behave correctly | NOT TESTED | — |
-| A22 | Post-PIE final stats/loadout/graphs remain available without stale runtime references; actor destruction/respawn safe | NOT TESTED | — |
-| A23 | Independent actor runtime states; no StatsComponent/Combat/progression regression | NOT TESTED | — |
-| A24 | All modified gameplay, UMG and Editor Utility Blueprints compile and save successfully | NOT TESTED | — |
+| A08 | EUW opens and docks/resizes in editor; controls work without Blueprint graph or manual DataTable editor | PASSED (incl. drag-dock and real clicks during PIE) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A09 | All registered character stats and source rows displayed before PIE; unavailable runtime fields labeled | PASSED (Calculated = PIE only in Editor Preview) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A10 | Correct initialized PIE target; opening mid-PIE and switching targets work; no cross-world writes | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A11 | Runtime base override and invested points recalculate actual gameplay stats; HUD reflects changes | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A12 | Current HP/Stamina and modifiers editable via validated API; valid bounds and reset policy | PASSED (no modifier system → N/A) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A13 | Level/point preview uses existing rule or labeled test budget, does not spend normal progression | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A14 | Source row edit, diff, explicit save and readback; preserves unrelated fields/rows and handles conflicts/save failures | PASSED (read-only/SCC-lock path NOT TESTED) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A15 | New PIE and asset reload use saved test configuration; staged changes survive stopping PIE | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A16 | Library lists complete actual catalog across four forms, including normally locked skills | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A17 | Selecting skill shows complete available fields; unavailable labeled; supported edits affect real execution and persist to source | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A18 | Debug Unlock All defaults ON for authorized PIE target, ownership/points unchanged; compatible equip works and actual form activation obeys rules | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A19 | Debug off/detach/close/end PIE revokes permission and restores/clears invalid equipment; normal saves unaffected; packaged game cannot enable debug | PASSED in editor; packaged NOT TESTED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A20 | HP graph reflects actual damage/heal; Stamina graph reflects actual expenditure/regen; current/max displayed | HP PASSED; Stamina gameplay-driven NOT TESTED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A21 | Recording controls, bounded memory, pause and repeated PIE behave correctly | PARTIAL (repeated PIE OK; overflow/pause controls not exercised) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A22 | Post-PIE final stats/loadout/graphs remain available without stale runtime references; actor destruction/respawn safe | PASSED | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A23 | Independent actor runtime states; no StatsComponent/Combat/progression regression | PARTIAL (RUN_01 runner not re-run) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
+| A24 | All modified gameplay, UMG and Editor Utility Blueprints compile and save successfully | PASSED (RUN_02 assets) | RUN_02 evidence: Docs/PROGRESS_WORKBENCH.md §4 |
 
 ## 7. End-to-end designer smoke test
 
@@ -144,6 +144,7 @@ Update after each milestone or meaningful blocker; refresh before session ends o
 - Unfinished P0 items: A01–A24 not tested
 - P1/P2 deferred: see milestone table
 - Uncommitted/unsaved assets and test cleanup: TBD
+- RUN_02 checkpoint: see Docs/PROGRESS_WORKBENCH.md §1 (next task) and §4 (evidence).
 - Next executable task: complete M0 and record actual capabilities
 
 ## 11. Final report (Agent fills in)
