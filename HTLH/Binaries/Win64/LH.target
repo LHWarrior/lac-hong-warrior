@@ -53,6 +53,38 @@
 	],
 	"RuntimeDependencies": [
 		{
+			"Path": "$(ProjectDir)/Binaries/Win64/D3D12/x64/D3D12Core.dll",
+			"Type": "NonUFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
+			"Type": "NonUFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Binaries/Win64/DML/x64/DirectML.dll",
+			"Type": "NonUFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Binaries/Win64/tbb12.dll",
+			"Type": "NonUFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Binaries/Win64/tbbmalloc.dll",
+			"Type": "NonUFS"
+		},
+		{
+			"Path": "$(ProjectDir)/LH.uproject",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/MetaHumanBodyTracker.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/TanVienPreview.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
 			"Type": "NonUFS"
 		},
@@ -3285,14 +3317,6 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/AI/MassAI/MassAI.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/AI/MassCrowd/MassCrowd.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Animation/ACLPlugin/ACLPlugin.uplugin",
 			"Type": "UFS"
 		},
@@ -3301,23 +3325,11 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Animation/AnimationModifierLibrary/AnimationModifierLibrary.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Animation/AnimationWarping/AnimationWarping.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Animation/AnimatorKit/AnimatorKit.uplugin",
 			"Type": "UFS"
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Animation/AudioDrivenAnimation/StreamingADA/StreamingADA.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Animation/BlendStack/BlendStack.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3377,10 +3389,6 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Animation/PoseSearch/PoseSearch.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Animation/RigLogic/RigLogic.uplugin",
 			"Type": "UFS"
 		},
@@ -3425,31 +3433,11 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/ChaosClothAssetDataflowNodes/ChaosClothAssetDataflowNodes.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/ChaosClothAssetEditorCore/ChaosClothAssetEditorCore.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/ChaosClothAsset/ChaosClothAsset.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/ChaosCloth/ChaosCloth.uplugin",
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/ChaosOutfitAsset/ChaosOutfitAsset.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/ChaosVD/ChaosVD.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Chooser/Chooser.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3530,6 +3518,10 @@
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Editor/AssetManagerEditor/AssetManagerEditor.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Editor/AssetReferenceRestrictions/AssetReferenceRestrictions.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3633,6 +3625,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Animation/ContextualAnimation/ContextualAnimation.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Experimental/Animation/Scribble/Scribble.uplugin",
 			"Type": "UFS"
 		},
@@ -3673,6 +3669,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Experimental/CommonConversation/CommonConversation.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Experimental/ControlFlows/ControlFlows.uplugin",
 			"Type": "UFS"
 		},
@@ -3705,10 +3705,6 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Experimental/GameplayTargetingSystem/TargetingSystem.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Experimental/GeometryCollectionPlugin/GeometryCollectionPlugin.uplugin",
 			"Type": "UFS"
 		},
@@ -3737,19 +3733,7 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Experimental/LiveLinkControlRig/LiveLinkControlRig.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Experimental/LocalizableMessage/LocalizableMessage.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Experimental/MeshModelingToolsetExp/MeshModelingToolsetExp.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Experimental/MeshResizing/MeshResizing.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3757,11 +3741,7 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Experimental/MoverIntegrations/MoverIntegrations.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Experimental/Mover/Mover.uplugin",
+			"Path": "$(EngineDir)/Plugins/Experimental/ModelContextProtocol/ModelContextProtocol.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3801,11 +3781,103 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Experimental/SlateIM/SlateIM.uplugin",
+			"Path": "$(EngineDir)/Plugins/Experimental/SemanticSearch/SemanticSearch.uplugin",
 			"Type": "UFS"
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Experimental/ToolPresets/ToolPresets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/ToolsetRegistry/ToolsetRegistry.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AIModuleToolset/AIModuleToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AllToolsets/AllToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AnimationAssistantToolset/AnimationAssistantToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AutomationTestToolset/AutomationTestToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/ConfigSettingsToolset/ConfigSettingsToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/ConversationToolset/ConversationToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/DataRegistryToolset/DataRegistryToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/DataflowAgent/DataflowAgent.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/EditorToolset/EditorToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GASToolsets/GASToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GameFeaturesToolset/GameFeaturesToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GameplayTagsToolset/GameplayTagsToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/MCPClientToolset/MCPClientToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/NiagaraToolsets/NiagaraToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PCGToolset/PCGToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PhysicsToolsets/PhysicsToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PluginToolset/PluginToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/SemanticSearchToolset/SemanticSearchToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/SlateInspectorToolset/SlateInspectorToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/StateTreeToolset/StateTreeToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/UMGToolSet/UMGToolSet.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/WorldConditionsToolset/WorldConditionsToolset.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -3945,15 +4017,7 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/MetaHuman/MetaHumanCharacter/MetaHumanCharacter.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/MetaHuman/MetaHumanCoreTechLib/MetaHumanCoreTech.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/MetaHuman/MetaHumanCrowd/MetaHumanCrowd.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -4041,18 +4105,6 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Runtime/AndroidFileServer/AndroidFileServer.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/AndroidPermission/AndroidPermission.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/AppleImageUtils/AppleImageUtils.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Runtime/ArchVisCharacter/ArchVisCharacter.uplugin",
 			"Type": "UFS"
 		},
@@ -4101,6 +4153,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Runtime/GameFeatures/GameFeatures.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Runtime/GameplayAbilities/GameplayAbilities.uplugin",
 			"Type": "UFS"
 		},
@@ -4121,10 +4177,6 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Runtime/GooglePAD/GooglePAD.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Runtime/HairStrands/HairStrands.uplugin",
 			"Type": "UFS"
 		},
@@ -4134,10 +4186,6 @@
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Runtime/LocationServicesBPLibrary/LocationServicesBPLibrary.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/MassGameplay/MassGameplay.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -4157,15 +4205,11 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Runtime/ModularGameplay/ModularGameplay.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Runtime/MsQuic/MsQuic.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/NavCorridor/NavCorridor.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/NetworkPrediction/NetworkPrediction.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -4197,19 +4241,11 @@
 			"Type": "UFS"
 		},
 		{
-			"Path": "$(EngineDir)/Plugins/Runtime/ScriptableToolsFramework/ScriptableToolsFramework.uplugin",
-			"Type": "UFS"
-		},
-		{
 			"Path": "$(EngineDir)/Plugins/Runtime/SignificanceManager/SignificanceManager.uplugin",
 			"Type": "UFS"
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Runtime/SkeletalMerging/SkeletalMerging.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/SmartObjects/SmartObjects.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -4246,14 +4282,6 @@
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Runtime/WorldConditions/WorldConditions.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/ZoneGraphAnnotations/ZoneGraphAnnotations.uplugin",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(EngineDir)/Plugins/Runtime/ZoneGraph/ZoneGraph.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -4295,57 +4323,26 @@
 		{
 			"Path": "$(EngineDir)/Plugins/WorldMetrics/WorldMetrics.uplugin",
 			"Type": "UFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Binaries/Win64/D3D12/x64/D3D12Core.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Binaries/Win64/DML/x64/DirectML.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Binaries/Win64/tbb12.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Binaries/Win64/tbbmalloc.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/LH.uproject",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/MetaHumanBodyTracker.uplugin",
-			"Type": "UFS"
 		}
 	],
 	"BuildPlugins": [
 		"ACLPlugin",
+		"AIModuleToolset",
 		"AISupport",
 		"ActorLayerUtilities",
 		"ActorSequence",
 		"AdvancedRenamer",
 		"AlembicImporter",
-		"AndroidDeviceProfileSelector",
-		"AndroidFileServer",
-		"AndroidMedia",
-		"AndroidMoviePlayer",
-		"AndroidPermission",
+		"AllToolsets",
+		"AnimationAssistantToolset",
 		"AnimationData",
 		"AnimationModifierLibrary",
 		"AnimationSharing",
-		"AnimationWarping",
 		"AnimatorKit",
-		"AppleImageUtils",
 		"AppleMoviePlayer",
 		"ArchVisCharacter",
 		"AssetManagerEditor",
+		"AssetReferenceRestrictions",
 		"AssetTags",
 		"AudioCapture",
 		"AudioInsights",
@@ -4354,12 +4351,12 @@
 		"AudioSynesthesia",
 		"AudioWidgets",
 		"AutomatedPerfTestTools",
+		"AutomationTestToolset",
 		"AutomationUtils",
 		"AvfMedia",
 		"BackChannel",
 		"BaseMaterial",
 		"BlendSpaceMotionAnalysis",
-		"BlendStack",
 		"BlueprintHeaderView",
 		"BlueprintMaterialTextureNodes",
 		"Bridge",
@@ -4375,44 +4372,45 @@
 		"ChangelistReview",
 		"ChaosCaching",
 		"ChaosCloth",
-		"ChaosClothAsset",
-		"ChaosClothAssetDataflowNodes",
-		"ChaosClothAssetEditorCore",
 		"ChaosEditor",
 		"ChaosInsights",
 		"ChaosNiagara",
-		"ChaosOutfitAsset",
 		"ChaosSolverPlugin",
 		"ChaosUserDataPT",
 		"ChaosVD",
 		"CharacterAI",
-		"Chooser",
 		"ChunkDownloader",
 		"CmdLinkServer",
 		"CodeLiteSourceCodeAccess",
 		"ColorGrading",
+		"CommonConversation",
 		"CompositeCore",
 		"ComputeFramework",
 		"ConcertMain",
 		"ConcertSharedSlate",
 		"ConcertSyncClient",
 		"ConcertSyncCore",
+		"ConfigSettingsToolset",
 		"ConsoleVariables",
 		"ContentBrowserAssetDataSource",
 		"ContentBrowserClassDataSource",
+		"ContextualAnimation",
 		"ControlFlows",
 		"ControlRig",
 		"ControlRigModules",
 		"ControlRigPhysics",
 		"ControlRigSpline",
+		"ConversationToolset",
 		"CryptoKeys",
 		"CurveEditorTools",
 		"CustomMeshComponent",
 		"D3D12VideoDecodersElectra",
 		"DNACalib",
 		"DataRegistry",
+		"DataRegistryToolset",
 		"DataValidation",
 		"Dataflow",
+		"DataflowAgent",
 		"DatasmithContent",
 		"DeformerGraph",
 		"DerivedDataBuildController",
@@ -4425,6 +4423,7 @@
 		"EditorScriptingUtilities",
 		"EditorTRSGizmo",
 		"EditorTelemetry",
+		"EditorToolset",
 		"ElectraCDM",
 		"ElectraCodecs",
 		"ElectraPlayer",
@@ -4440,13 +4439,17 @@
 		"FileSandbox",
 		"Fracture",
 		"FullBodyIK",
+		"GASToolsets",
 		"GLTFExporter",
 		"GPUReshape",
+		"GameFeatures",
+		"GameFeaturesToolset",
 		"GameplayAbilities",
 		"GameplayCameras",
 		"GameplayInsights",
 		"GameplayStateTree",
 		"GameplayTagsEditor",
+		"GameplayTagsToolset",
 		"GeometryCache",
 		"GeometryCollectionPlugin",
 		"GeometryDataflow",
@@ -4457,12 +4460,10 @@
 		"GizmoFramework",
 		"GlobalConfigurationData",
 		"GoogleCloudMessaging",
-		"GooglePAD",
 		"HairStrands",
 		"HttpBlueprint",
 		"HttpInsights",
 		"IKRig",
-		"IOSDeviceProfileSelector",
 		"ImgMedia",
 		"InputDebugging",
 		"Interchange",
@@ -4470,7 +4471,6 @@
 		"InterchangeAxfAssets",
 		"InterchangeEditor",
 		"InterchangeTests",
-		"IoStoreInsights",
 		"JsonBlueprintUtilities",
 		"KDevelopSourceCodeAccess",
 		"Landmass",
@@ -4481,16 +4481,13 @@
 		"LightMixer",
 		"LinuxDeviceProfileSelector",
 		"LiveLink",
-		"LiveLinkControlRig",
 		"LiveLinkDevice",
 		"LiveLinkHub",
 		"LocalizableMessage",
 		"LocationServicesBPLibrary",
+		"MCPClientToolset",
 		"MP4Utilities",
 		"MacGraphicsSwitching",
-		"MassAI",
-		"MassCrowd",
-		"MassGameplay",
 		"MassInsights",
 		"MaterialAnalyzer",
 		"MaterialAssetWizard",
@@ -4501,24 +4498,19 @@
 		"MediaPlayerEditor",
 		"MediaProfile",
 		"MeshModelingToolset",
-		"MeshModelingToolsetExp",
 		"MeshPainting",
-		"MeshResizing",
 		"MessageBusTester",
 		"MetaHuman",
 		"MetaHumanBodyTracker",
-		"MetaHumanCharacter",
 		"MetaHumanCoreTech",
-		"MetaHumanCrowd",
 		"MetaHumanLiveLink",
 		"MetaHumanSDK",
 		"Metasound",
-		"MobileLauncherProfileWizard",
 		"MobilePatchingUtils",
+		"ModelContextProtocol",
 		"ModelViewViewModel",
+		"ModularGameplay",
 		"MotionWarping",
-		"Mover",
-		"MoverIntegrations",
 		"MsQuic",
 		"Mutable",
 		"MutableAssetUserData",
@@ -4528,12 +4520,11 @@
 		"NNERuntimeBasicCpu",
 		"NNERuntimeORT",
 		"NamingTokens",
-		"NavCorridor",
-		"NetworkPrediction",
 		"Niagara",
 		"NiagaraInsights",
 		"NiagaraPreviewContent",
 		"NiagaraSimCaching",
+		"NiagaraToolsets",
 		"NullSourceCodeAccess",
 		"ObjectMixer",
 		"OnlineBase",
@@ -4550,18 +4541,20 @@
 		"PCGBiomeCore",
 		"PCGBiomeSample",
 		"PCGGeometryScriptInterop",
+		"PCGToolset",
 		"Paper2D",
 		"PerforceSourceControl",
 		"PerformanceCaptureCore",
 		"PhysicsControl",
+		"PhysicsToolsets",
 		"PixWinPlugin",
 		"PlanarCut",
 		"PlasticSourceControl",
 		"PlatformCrypto",
 		"PluginBrowser",
+		"PluginToolset",
 		"PluginUtils",
 		"PortableObjectFileDataSource",
-		"PoseSearch",
 		"ProceduralMeshComponent",
 		"ProjectLauncher",
 		"PropertyAccessEditor",
@@ -4579,7 +4572,8 @@
 		"RuntimeTelemetry",
 		"SQLiteCore",
 		"Scribble",
-		"ScriptableToolsFramework",
+		"SemanticSearch",
+		"SemanticSearchToolset",
 		"SequenceNavigator",
 		"SequenceValidator",
 		"SequencerAnimTools",
@@ -4588,22 +4582,24 @@
 		"SkeletalMerging",
 		"SkeletalMeshModelingTools",
 		"SkeletalReduction",
-		"SlateIM",
-		"SmartObjects",
+		"SlateInspectorToolset",
 		"SoundFields",
 		"SpeedTreeImporter",
 		"StateTree",
+		"StateTreeToolset",
 		"StreamingADA",
 		"SubversionSourceControl",
 		"Synthesis",
 		"Takes",
-		"TargetingSystem",
+		"TanVienPreview",
 		"TcpMessaging",
 		"TemplateSequence",
 		"TmvMedia",
 		"ToolPresets",
+		"ToolsetRegistry",
 		"TraceUtilities",
 		"TweeningUtils",
+		"UMGToolSet",
 		"UMGWidgetPreview",
 		"UObjectPlugin",
 		"UVEditor",
@@ -4621,12 +4617,11 @@
 		"WindowsMoviePlayer",
 		"WmfMedia",
 		"WorldConditions",
+		"WorldConditionsToolset",
 		"WorldMetrics",
 		"WorldPartitionHLODUtilities",
 		"XGEController",
-		"XInputDevice",
-		"ZoneGraph",
-		"ZoneGraphAnnotations"
+		"XInputDevice"
 	],
 	"AdditionalProperties": [
 		{

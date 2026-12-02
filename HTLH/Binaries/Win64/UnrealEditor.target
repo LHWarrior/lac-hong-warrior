@@ -24,6 +24,62 @@
 	},
 	"BuildProducts": [
 		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-BodyTracker.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-BodyTracker.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyOptimizer.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyOptimizer.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyTracker.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyTracker.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-Segmentation.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-Segmentation.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor.modules",
+			"Type": "RequiredResource"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/Binaries/Win64/UnrealEditor-TanVienPreview.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/Binaries/Win64/UnrealEditor-TanVienPreview.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/Binaries/Win64/UnrealEditor-TanVienPreviewEditor.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/Binaries/Win64/UnrealEditor-TanVienPreviewEditor.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/Binaries/Win64/UnrealEditor.modules",
+			"Type": "RequiredResource"
+		},
+		{
 			"Path": "$(EngineDir)/Binaries/ThirdParty/USD/UsdResources/Win64/X64/plugins/ar/resources/plugInfo.json",
 			"Type": "RequiredResource"
 		},
@@ -13650,45 +13706,21 @@
 		{
 			"Path": "$(EngineDir)/Plugins/XGEController/Binaries/Win64/UnrealEditor.modules",
 			"Type": "RequiredResource"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-BodyTracker.dll",
-			"Type": "DynamicLibrary"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-BodyTracker.pdb",
-			"Type": "SymbolFile"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyOptimizer.dll",
-			"Type": "DynamicLibrary"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyOptimizer.pdb",
-			"Type": "SymbolFile"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyTracker.dll",
-			"Type": "DynamicLibrary"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-MetaHumanBodyTracker.pdb",
-			"Type": "SymbolFile"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-Segmentation.dll",
-			"Type": "DynamicLibrary"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor-Segmentation.pdb",
-			"Type": "SymbolFile"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/Binaries/Win64/UnrealEditor.modules",
-			"Type": "RequiredResource"
 		}
 	],
 	"RuntimeDependencies": [
+		{
+			"Path": "$(ProjectDir)/LH.uproject",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/MetaHumanBodyTracker.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/TanVienPreview/TanVienPreview.uplugin",
+			"Type": "UFS"
+		},
 		{
 			"Path": "$(EngineDir)/Binaries/DotNET/OidcToken/win-x64/OidcToken.exe",
 			"Type": "NonUFS"
@@ -39050,6 +39082,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Editor/AssetReferenceRestrictions/AssetReferenceRestrictions.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Editor/BlueprintHeaderView/BlueprintHeaderView.uplugin",
 			"Type": "UFS"
 		},
@@ -39278,6 +39314,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Experimental/CommonConversation/CommonConversation.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Experimental/ControlFlows/ControlFlows.uplugin",
 			"Type": "UFS"
 		},
@@ -39502,6 +39542,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Experimental/ModelContextProtocol/ModelContextProtocol.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Experimental/MutableAssetUserData/MutableAssetUserData.uplugin",
 			"Type": "UFS"
 		},
@@ -39594,6 +39638,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Experimental/SemanticSearch/SemanticSearch.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Experimental/SequenceNavigator/SequenceNavigator.uplugin",
 			"Type": "UFS"
 		},
@@ -39603,6 +39651,98 @@
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Experimental/ToolPresets/ToolPresets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/ToolsetRegistry/ToolsetRegistry.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AIModuleToolset/AIModuleToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AllToolsets/AllToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AnimationAssistantToolset/AnimationAssistantToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/AutomationTestToolset/AutomationTestToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/ConfigSettingsToolset/ConfigSettingsToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/ConversationToolset/ConversationToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/DataRegistryToolset/DataRegistryToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/DataflowAgent/DataflowAgent.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/EditorToolset/EditorToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GASToolsets/GASToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GameFeaturesToolset/GameFeaturesToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/GameplayTagsToolset/GameplayTagsToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/MCPClientToolset/MCPClientToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/NiagaraToolsets/NiagaraToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PCGToolset/PCGToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PhysicsToolsets/PhysicsToolsets.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/PluginToolset/PluginToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/SemanticSearchToolset/SemanticSearchToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/SlateInspectorToolset/SlateInspectorToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/StateTreeToolset/StateTreeToolset.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/UMGToolSet/UMGToolSet.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Experimental/Toolsets/WorldConditionsToolset/WorldConditionsToolset.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -39902,11 +40042,23 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Runtime/DataRegistry/DataRegistry.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Runtime/Database/SQLiteCore/SQLiteCore.uplugin",
 			"Type": "UFS"
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Runtime/ExampleDeviceProfileSelector/ExampleDeviceProfileSelector.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Runtime/GameFeatures/GameFeatures.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Runtime/GameplayAbilities/GameplayAbilities.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -40022,6 +40174,10 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(EngineDir)/Plugins/Runtime/ModularGameplay/ModularGameplay.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(EngineDir)/Plugins/Runtime/MsQuic/MsQuic.uplugin",
 			"Type": "UFS"
 		},
@@ -40091,6 +40247,10 @@
 		},
 		{
 			"Path": "$(EngineDir)/Plugins/Runtime/Windows/XInputDevice/XInputDevice.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(EngineDir)/Plugins/Runtime/WorldConditions/WorldConditions.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -40188,23 +40348,18 @@
 		{
 			"Path": "$(EngineDir)/Shaders/StandaloneRenderer/OpenGL/SplashVertexShader.glsl",
 			"Type": "UFS"
-		},
-		{
-			"Path": "$(ProjectDir)/LH.uproject",
-			"Type": "UFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/Marketplace/MetaHumanBodyTracker/MetaHumanBodyTracker.uplugin",
-			"Type": "UFS"
 		}
 	],
 	"BuildPlugins": [
 		"ACLPlugin",
+		"AIModuleToolset",
 		"AISupport",
 		"ActorLayerUtilities",
 		"ActorSequence",
 		"AdvancedRenamer",
 		"AlembicImporter",
+		"AllToolsets",
+		"AnimationAssistantToolset",
 		"AnimationData",
 		"AnimationModifierLibrary",
 		"AnimationSharing",
@@ -40212,6 +40367,7 @@
 		"AppleMoviePlayer",
 		"ArchVisCharacter",
 		"AssetManagerEditor",
+		"AssetReferenceRestrictions",
 		"AssetTags",
 		"AudioCapture",
 		"AudioInsights",
@@ -40220,6 +40376,7 @@
 		"AudioSynesthesia",
 		"AudioWidgets",
 		"AutomatedPerfTestTools",
+		"AutomationTestToolset",
 		"AutomationUtils",
 		"AvfMedia",
 		"BackChannel",
@@ -40252,12 +40409,14 @@
 		"CmdLinkServer",
 		"CodeLiteSourceCodeAccess",
 		"ColorGrading",
+		"CommonConversation",
 		"CompositeCore",
 		"ComputeFramework",
 		"ConcertMain",
 		"ConcertSharedSlate",
 		"ConcertSyncClient",
 		"ConcertSyncCore",
+		"ConfigSettingsToolset",
 		"ConsoleVariables",
 		"ContentBrowserAssetDataSource",
 		"ContentBrowserClassDataSource",
@@ -40267,13 +40426,17 @@
 		"ControlRigModules",
 		"ControlRigPhysics",
 		"ControlRigSpline",
+		"ConversationToolset",
 		"CryptoKeys",
 		"CurveEditorTools",
 		"CustomMeshComponent",
 		"D3D12VideoDecodersElectra",
 		"DNACalib",
+		"DataRegistry",
+		"DataRegistryToolset",
 		"DataValidation",
 		"Dataflow",
+		"DataflowAgent",
 		"DatasmithContent",
 		"DeformerGraph",
 		"DerivedDataBuildController",
@@ -40287,6 +40450,7 @@
 		"EditorScriptingUtilities",
 		"EditorTRSGizmo",
 		"EditorTelemetry",
+		"EditorToolset",
 		"ElectraCDM",
 		"ElectraCodecs",
 		"ElectraPlayer",
@@ -40302,12 +40466,17 @@
 		"FileSandbox",
 		"Fracture",
 		"FullBodyIK",
+		"GASToolsets",
 		"GLTFExporter",
 		"GPUReshape",
+		"GameFeatures",
+		"GameFeaturesToolset",
+		"GameplayAbilities",
 		"GameplayCameras",
 		"GameplayInsights",
 		"GameplayStateTree",
 		"GameplayTagsEditor",
+		"GameplayTagsToolset",
 		"GeometryCache",
 		"GeometryCollectionPlugin",
 		"GeometryDataflow",
@@ -40344,6 +40513,7 @@
 		"LiveLinkHub",
 		"LocalizableMessage",
 		"LocationServicesBPLibrary",
+		"MCPClientToolset",
 		"MP4Utilities",
 		"MacGraphicsSwitching",
 		"MassInsights",
@@ -40368,8 +40538,10 @@
 		"MetaHumanSDK",
 		"Metasound",
 		"MobilePatchingUtils",
+		"ModelContextProtocol",
 		"ModelViewViewModel",
 		"ModelingToolsEditorMode",
+		"ModularGameplay",
 		"MotionWarping",
 		"MsQuic",
 		"Mutable",
@@ -40385,6 +40557,7 @@
 		"NiagaraInsights",
 		"NiagaraPreviewContent",
 		"NiagaraSimCaching",
+		"NiagaraToolsets",
 		"NullSourceCodeAccess",
 		"ObjectMixer",
 		"OnlineBase",
@@ -40401,15 +40574,18 @@
 		"PCGBiomeCore",
 		"PCGBiomeSample",
 		"PCGGeometryScriptInterop",
+		"PCGToolset",
 		"Paper2D",
 		"PerforceSourceControl",
 		"PerformanceCaptureCore",
 		"PhysicsControl",
+		"PhysicsToolsets",
 		"PixWinPlugin",
 		"PlanarCut",
 		"PlasticSourceControl",
 		"PlatformCrypto",
 		"PluginBrowser",
+		"PluginToolset",
 		"PluginUtils",
 		"PortableObjectFileDataSource",
 		"ProceduralMeshComponent",
@@ -40430,6 +40606,8 @@
 		"RuntimeTelemetry",
 		"SQLiteCore",
 		"Scribble",
+		"SemanticSearch",
+		"SemanticSearchToolset",
 		"SequenceNavigator",
 		"SequenceValidator",
 		"SequencerAnimTools",
@@ -40438,20 +40616,25 @@
 		"SkeletalMerging",
 		"SkeletalMeshModelingTools",
 		"SkeletalReduction",
+		"SlateInspectorToolset",
 		"SoundFields",
 		"SpeedTreeImporter",
 		"StateTree",
+		"StateTreeToolset",
 		"StreamingADA",
 		"StylusInput",
 		"SubversionSourceControl",
 		"Synthesis",
 		"Takes",
+		"TanVienPreview",
 		"TcpMessaging",
 		"TemplateSequence",
 		"TmvMedia",
 		"ToolPresets",
+		"ToolsetRegistry",
 		"TraceUtilities",
 		"TweeningUtils",
+		"UMGToolSet",
 		"UMGWidgetPreview",
 		"UObjectPlugin",
 		"UVEditor",
@@ -40468,6 +40651,8 @@
 		"WindowsDeviceProfileSelector",
 		"WindowsMoviePlayer",
 		"WmfMedia",
+		"WorldConditions",
+		"WorldConditionsToolset",
 		"WorldMetrics",
 		"WorldPartitionHLODUtilities",
 		"XCodeSourceCodeAccess",
@@ -40477,19 +40662,19 @@
 	"AdditionalProperties": [
 		{
 			"Name": "Uba",
-			"Value": "D:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaDetours.dll"
+			"Value": "T:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaDetours.dll"
 		},
 		{
 			"Name": "Uba",
-			"Value": "D:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaAgent.exe"
+			"Value": "T:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaAgent.exe"
 		},
 		{
 			"Name": "Uba",
-			"Value": "D:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaHost.toml"
+			"Value": "T:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaHost.toml"
 		},
 		{
 			"Name": "Uba",
-			"Value": "D:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaAgent.toml"
+			"Value": "T:\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealBuildAccelerator\\x64\\UbaAgent.toml"
 		},
 		{
 			"Name": "SDK",
