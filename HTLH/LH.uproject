@@ -1,15 +1,11 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "{858970E7-4184-4BD8-F121-D4A23110B77A}",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
 		{
 			"Name": "ContextualAnimation",
-			"Enabled": true
-		},
-		{
-			"Name": "TanVienPreview",
 			"Enabled": true
 		},
 		{

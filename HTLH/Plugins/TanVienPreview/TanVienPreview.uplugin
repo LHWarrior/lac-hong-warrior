@@ -1,0 +1,10 @@
+{
+ "FileVersion":3,"Version":1,"VersionName":"0.3","FriendlyName":"Tan Vien Level Preview",
+ "Description":"Isolated interaction and walking prototype for TanVien maps. Includes the Lac Hong buff system and the LH Buff Builder editor tool.",
+ "Category":"Prototyping","CanContainContent":false,"EnabledByDefault":true,
+ "Plugins":[{"Name":"ContextualAnimation","Enabled":true},{"Name":"ProceduralMeshComponent","Enabled":true},{"Name":"MotionWarping","Enabled":true}],
+ "Modules":[
+  {"Name":"TanVienPreview","Type":"Runtime","LoadingPhase":"Default"},
+  {"Name":"TanVienPreviewEditor","Type":"Editor","LoadingPhase":"Default"}
+ ]
+}
